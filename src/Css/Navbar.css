@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+
+.navbar{
+    background-color: black;
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    
+    justify-content: space-between;
+}
+
+.movieApp{
+    font-size: 2em;
+    padding: 0.5em;
+}
+
+.navbarlinks{
+    font-size: 1.5em;
+    width: 15%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.9em;
+}
